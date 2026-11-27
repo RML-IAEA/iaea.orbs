@@ -10,6 +10,15 @@
         "depth":"Surface",
         "data":[
           {
+            "begperiod":"2026\/11\/25 7:28",
+            "Cs-134":null,
+            "Cs-134_nd":0.34,
+            "Cs-137":null,
+            "Cs-137_nd":0.29,
+            "H-3":null,
+            "H-3_nd":null
+          },
+          {
             "begperiod":"2026\/11\/24 7:28",
             "Cs-134":null,
             "Cs-134_nd":0.31,
@@ -18176,6 +18185,15 @@
       {
         "depth":"Surface",
         "data":[
+          {
+            "begperiod":"2026\/11\/25 6:56",
+            "Cs-134":null,
+            "Cs-134_nd":0.72,
+            "Cs-137":null,
+            "Cs-137_nd":0.66,
+            "H-3":null,
+            "H-3_nd":null
+          },
           {
             "begperiod":"2026\/11\/24 6:50",
             "Cs-134":null,
@@ -36658,6 +36676,15 @@
       {
         "depth":"Surface",
         "data":[
+          {
+            "begperiod":"2026\/11\/25 9:10",
+            "Cs-134":null,
+            "Cs-134_nd":0.6,
+            "Cs-137":null,
+            "Cs-137_nd":0.58,
+            "H-3":null,
+            "H-3_nd":null
+          },
           {
             "begperiod":"2026\/11\/24 7:55",
             "Cs-134":null,
