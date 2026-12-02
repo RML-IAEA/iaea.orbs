@@ -559,6 +559,18 @@ id,org,station,lat,lon,begperiod,Sample,Radionuclide,Dt,Dt_unc,ND,Unit
 262,NRA,,37.211425,141.1783722222,2021/05/13,Yellow striped flounder(meat),H-3:TFWT,0.063,0.008,,Bq/kg-fresh
 262,NRA,,37.211425,141.1783722222,2021/05/13,Yellow striped flounder(meat),H-3:OBT,,,0.28,Bq/L-combustion water
 262,NRA,,37.211425,141.1783722222,2021/05/13,Yellow striped flounder(meat),H-3:OBT,,,0.062,Bq/kg-fresh
+265,TEPCO,T-S1,37.5847222222,141.0422222222,2026/10/30,Common skete (muscle),Cs-134,,,3.6,Bq/kg-fresh
+265,TEPCO,T-S1,37.5847222222,141.0422222222,2026/10/30,Blue crab (whole),Cs-134,,,3.6,Bq/kg-fresh
+265,TEPCO,T-S1,37.5847222222,141.0422222222,2026/10/30,Flatfish (muscle),Cs-134,,,3.8,Bq/kg-fresh
+265,TEPCO,T-S1,37.5847222222,141.0422222222,2026/10/30,Red sea bream (muscle),Cs-134,,,3.9,Bq/kg-fresh
+265,TEPCO,T-S1,37.5847222222,141.0422222222,2026/10/30,John dory (muscle),Cs-134,,,3.6,Bq/kg-fresh
+265,TEPCO,T-S1,37.5847222222,141.0422222222,2026/10/30,Crimson sea bream (muscle),Cs-134,,,3.6,Bq/kg-fresh
+265,TEPCO,T-S1,37.5847222222,141.0422222222,2026/10/30,Common skete (muscle),Cs-137,,,4.0,Bq/kg-fresh
+265,TEPCO,T-S1,37.5847222222,141.0422222222,2026/10/30,Blue crab (whole),Cs-137,,,3.5,Bq/kg-fresh
+265,TEPCO,T-S1,37.5847222222,141.0422222222,2026/10/30,Flatfish (muscle),Cs-137,,,4.3,Bq/kg-fresh
+265,TEPCO,T-S1,37.5847222222,141.0422222222,2026/10/30,Red sea bream (muscle),Cs-137,,,3.4,Bq/kg-fresh
+265,TEPCO,T-S1,37.5847222222,141.0422222222,2026/10/30,John dory (muscle),Cs-137,,,4.0,Bq/kg-fresh
+265,TEPCO,T-S1,37.5847222222,141.0422222222,2026/10/30,Crimson sea bream (muscle),Cs-137,,,3.7,Bq/kg-fresh
 265,TEPCO,T-S1,37.5847222222,141.0422222222,2026/9/30,Common skete (muscle),Cs-134,,,2.8,Bq/kg-fresh
 265,TEPCO,T-S1,37.5847222222,141.0422222222,2026/9/30,Blue crab (whole),Cs-134,,,3.3,Bq/kg-fresh
 265,TEPCO,T-S1,37.5847222222,141.0422222222,2026/9/30,Flatfish (muscle),Cs-134,,,3.7,Bq/kg-fresh
@@ -597,6 +609,10 @@ id,org,station,lat,lon,begperiod,Sample,Radionuclide,Dt,Dt_unc,ND,Unit
 265,TEPCO,T-S1,37.5847222222,141.0422222222,2026/6/11,Flatfish (muscle),Cs-137,,,3.7,Bq/kg-fresh
 265,TEPCO,T-S1,37.5847222222,141.0422222222,2026/6/11,Flatfish (muscle),Cs-137,,,6.3,Bq/kg-fresh
 265,TEPCO,T-S1,37.5847222222,141.0422222222,2026/6/11,Red sea bream (muscle),Cs-137,,,3.3,Bq/kg-fresh
+265,TEPCO,T-S1,37.5847222222,141.0422222222,2026/6/11,Flatfish (muscle),H-3:TFWT,0.076,,,Bq/L
+265,TEPCO,T-S1,37.5847222222,141.0422222222,2026/6/11,Flatfish (muscle),H-3:TFWT,0.06,,,Bq/kg-fresh
+265,TEPCO,T-S1,37.5847222222,141.0422222222,2026/6/11,Flatfish (muscle),H-3:OBT,,,0.23,Bq/L
+265,TEPCO,T-S1,37.5847222222,141.0422222222,2026/6/11,Flatfish (muscle),H-3:OBT,,,0.032,Bq/kg-fresh
 265,TEPCO,T-S1,37.5847222222,141.0422222222,2026/5/14,Common skete (muscle),Cs-134,,,3.5,Bq/kg-fresh
 265,TEPCO,T-S1,37.5847222222,141.0422222222,2026/5/14,Black rockfish (muscle),Cs-134,,,3.7,Bq/kg-fresh
 265,TEPCO,T-S1,37.5847222222,141.0422222222,2026/5/14,Flatfish (muscle),Cs-134,,,3.7,Bq/kg-fresh
@@ -1347,6 +1363,10 @@ id,org,station,lat,lon,begperiod,Sample,Radionuclide,Dt,Dt_unc,ND,Unit
 265,TEPCO,T-S1,37.5847222222,141.0422222222,2021/3/25,Microstomus achne (muscle),Cs-137,,,4.1,Bq/kg-fresh
 265,TEPCO,T-S1,37.5847222222,141.0422222222,2021/3/25,Black rockfish (muscle),Cs-137,,,3.4,Bq/kg-fresh
 265,TEPCO,T-S1,37.5847222222,141.0422222222,2021/3/25,Lepidotrigla microptena (muscle),Cs-137,,,3.4,Bq/kg-fresh
+266,TEPCO,T-S2,37.5527777778,141.0625,2026/10/30,Flatfish (muscle),Cs-134,,,7.4,Bq/kg-fresh
+266,TEPCO,T-S2,37.5527777778,141.0625,2026/10/30,Searobin (muscle),Cs-134,,,3.5,Bq/kg-fresh
+266,TEPCO,T-S2,37.5527777778,141.0625,2026/10/30,Flatfish (muscle),Cs-137,,,7.3,Bq/kg-fresh
+266,TEPCO,T-S2,37.5527777778,141.0625,2026/10/30,Searobin (muscle),Cs-137,,,3.8,Bq/kg-fresh
 266,TEPCO,T-S2,37.5527777778,141.0625,2026/9/30,Chub mackerel (muscle),Cs-134,,,3.5,Bq/kg-fresh
 266,TEPCO,T-S2,37.5527777778,141.0625,2026/9/30,Blue crab (whole),Cs-134,,,4.3,Bq/kg-fresh
 266,TEPCO,T-S2,37.5527777778,141.0625,2026/9/30,Smooth dogfish (muscle),Cs-134,,,3.9,Bq/kg-fresh
@@ -1385,6 +1405,10 @@ id,org,station,lat,lon,begperiod,Sample,Radionuclide,Dt,Dt_unc,ND,Unit
 266,TEPCO,T-S2,37.5527777778,141.0625,2026/6/11,Microstomus achne (muscle),Cs-137,,,2.7,Bq/kg-fresh
 266,TEPCO,T-S2,37.5527777778,141.0625,2026/6/11,Fox jacopever (muscle),Cs-137,,,3.5,Bq/kg-fresh
 266,TEPCO,T-S2,37.5527777778,141.0625,2026/6/11,Sebastes cheni (muscle),Cs-137,,,3.6,Bq/kg-fresh
+266,TEPCO,T-S2,37.5527777778,141.0625,2026/6/11,Flatfish (muscle),H-3:TFWT,0.09,,,Bq/L
+266,TEPCO,T-S2,37.5527777778,141.0625,2026/6/11,Flatfish (muscle),H-3:TFWT,0.07,,,Bq/kg-fresh
+266,TEPCO,T-S2,37.5527777778,141.0625,2026/6/11,Flatfish (muscle),H-3:OBT,,,0.23,Bq/L
+266,TEPCO,T-S2,37.5527777778,141.0625,2026/6/11,Flatfish (muscle),H-3:OBT,,,0.032,Bq/kg-fresh
 266,TEPCO,T-S2,37.5527777778,141.0625,2026/5/14,Sea bass (muscle),Cs-134,,,4.3,Bq/kg-fresh
 266,TEPCO,T-S2,37.5527777778,141.0625,2026/5/14,Flatfish (muscle),Cs-134,,,3.5,Bq/kg-fresh
 266,TEPCO,T-S2,37.5527777778,141.0625,2026/5/14,Flatfish (muscle),Cs-134,,,6.0,Bq/kg-fresh
@@ -2019,6 +2043,10 @@ id,org,station,lat,lon,begperiod,Sample,Radionuclide,Dt,Dt_unc,ND,Unit
 266,TEPCO,T-S2,37.5527777778,141.0625,2021/3/25,Flatfish (muscle),Cs-137,,,3.0,Bq/kg-fresh
 266,TEPCO,T-S2,37.5527777778,141.0625,2021/3/25,Marbled sole (muscle),Cs-137,,,4.7,Bq/kg-fresh
 266,TEPCO,T-S2,37.5527777778,141.0625,2021/3/25,Ridged-eye flounder (muscle),Cs-137,,,3.8,Bq/kg-fresh
+267,TEPCO,T-S3,37.4583333333,141.0788888889,2026/10/21,Blue crab (whole),Cs-134,,,2.9,Bq/kg-fresh
+267,TEPCO,T-S3,37.4583333333,141.0788888889,2026/10/21,Searobin (muscle),Cs-134,,,4.1,Bq/kg-fresh
+267,TEPCO,T-S3,37.4583333333,141.0788888889,2026/10/21,Blue crab (whole),Cs-137,,,4.1,Bq/kg-fresh
+267,TEPCO,T-S3,37.4583333333,141.0788888889,2026/10/21,Searobin (muscle),Cs-137,,,4.0,Bq/kg-fresh
 267,TEPCO,T-S3,37.4583333333,141.0788888889,2026/9/2,Common skete (muscle),Cs-134,,,3.9,Bq/kg-fresh
 267,TEPCO,T-S3,37.4583333333,141.0788888889,2026/9/2,Flatfish (muscle),Cs-134,,,4.1,Bq/kg-fresh
 267,TEPCO,T-S3,37.4583333333,141.0788888889,2026/9/2,Flatfish (muscle),Cs-134,,,5.3,Bq/kg-fresh
@@ -2083,6 +2111,10 @@ id,org,station,lat,lon,begperiod,Sample,Radionuclide,Dt,Dt_unc,ND,Unit
 267,TEPCO,T-S3,37.4583333333,141.0788888889,2026/6/17,Red sea bream (muscle),Cs-137,,,3.8,Bq/kg-fresh
 267,TEPCO,T-S3,37.4583333333,141.0788888889,2026/6/17,John dory (muscle),Cs-137,,,3.7,Bq/kg-fresh
 267,TEPCO,T-S3,37.4583333333,141.0788888889,2026/6/17,Striped mullet (muscle),Cs-137,8.9,,,Bq/kg-fresh
+267,TEPCO,T-S3,37.4583333333,141.0788888889,2026/6/17,Flatfish (muscle),H-3:TFWT,0.078,,,Bq/L
+267,TEPCO,T-S3,37.4583333333,141.0788888889,2026/6/17,Flatfish (muscle),H-3:TFWT,0.062,,,Bq/kg-fresh
+267,TEPCO,T-S3,37.4583333333,141.0788888889,2026/6/17,Flatfish (muscle),H-3:OBT,,,0.23,Bq/L
+267,TEPCO,T-S3,37.4583333333,141.0788888889,2026/6/17,Flatfish (muscle),H-3:OBT,,,0.031,Bq/kg-fresh
 267,TEPCO,T-S3,37.4583333333,141.0788888889,2026/5/20,Flatfish (muscle),Cs-134,,,3.9,Bq/kg-fresh
 267,TEPCO,T-S3,37.4583333333,141.0788888889,2026/5/20,Flatfish (muscle),Cs-134,,,7.8,Bq/kg-fresh
 267,TEPCO,T-S3,37.4583333333,141.0788888889,2026/5/20,Searobin (muscle),Cs-134,,,3.7,Bq/kg-fresh
@@ -2893,6 +2925,22 @@ id,org,station,lat,lon,begperiod,Sample,Radionuclide,Dt,Dt_unc,ND,Unit
 267,TEPCO,T-S3,37.4583333333,141.0788888889,2021/3/5,Common skete (muscle),Cs-137,,,3.3,Bq/kg-fresh
 267,TEPCO,T-S3,37.4583333333,141.0788888889,2021/3/5,Flatfish (muscle),Cs-137,,,4.0,Bq/kg-fresh
 267,TEPCO,T-S3,37.4583333333,141.0788888889,2021/3/5,Roundnose flounder (muscle),Cs-137,,,3.4,Bq/kg-fresh
+268,TEPCO,T-S4,37.4286111111,141.0825,2026/10/21,Flatfish (muscle),Cs-134,,,4.3,Bq/kg-fresh
+268,TEPCO,T-S4,37.4286111111,141.0825,2026/10/21,Flatfish (muscle),Cs-134,,,5.9,Bq/kg-fresh
+268,TEPCO,T-S4,37.4286111111,141.0825,2026/10/21,Searobin (muscle),Cs-134,,,3.7,Bq/kg-fresh
+268,TEPCO,T-S4,37.4286111111,141.0825,2026/10/21,Common skete (muscle),Cs-134,,,4.0,Bq/kg-fresh
+268,TEPCO,T-S4,37.4286111111,141.0825,2026/10/21,Crimson sea bream (muscle),Cs-134,,,3.4,Bq/kg-fresh
+268,TEPCO,T-S4,37.4286111111,141.0825,2026/10/21,Japanese amberjack (muscle),Cs-134,,,4.0,Bq/kg-fresh
+268,TEPCO,T-S4,37.4286111111,141.0825,2026/10/21,Blue crab (whole),Cs-134,,,3.4,Bq/kg-fresh
+268,TEPCO,T-S4,37.4286111111,141.0825,2026/10/21,John dory (muscle),Cs-134,,,3.3,Bq/kg-fresh
+268,TEPCO,T-S4,37.4286111111,141.0825,2026/10/21,Flatfish (muscle),Cs-137,,,3.8,Bq/kg-fresh
+268,TEPCO,T-S4,37.4286111111,141.0825,2026/10/21,Flatfish (muscle),Cs-137,,,5.3,Bq/kg-fresh
+268,TEPCO,T-S4,37.4286111111,141.0825,2026/10/21,Searobin (muscle),Cs-137,,,3.8,Bq/kg-fresh
+268,TEPCO,T-S4,37.4286111111,141.0825,2026/10/21,Common skete (muscle),Cs-137,,,4.0,Bq/kg-fresh
+268,TEPCO,T-S4,37.4286111111,141.0825,2026/10/21,Crimson sea bream (muscle),Cs-137,,,3.2,Bq/kg-fresh
+268,TEPCO,T-S4,37.4286111111,141.0825,2026/10/21,Japanese amberjack (muscle),Cs-137,,,4.5,Bq/kg-fresh
+268,TEPCO,T-S4,37.4286111111,141.0825,2026/10/21,Blue crab (whole),Cs-137,,,3.7,Bq/kg-fresh
+268,TEPCO,T-S4,37.4286111111,141.0825,2026/10/21,John dory (muscle),Cs-137,,,3.2,Bq/kg-fresh
 268,TEPCO,T-S4,37.4286111111,141.0825,2026/9/2,Flatfish (muscle),Cs-134,,,3.2,Bq/kg-fresh
 268,TEPCO,T-S4,37.4286111111,141.0825,2026/9/2,Searobin (muscle),Cs-134,,,3.3,Bq/kg-fresh
 268,TEPCO,T-S4,37.4286111111,141.0825,2026/9/2,Common skete (muscle),Cs-134,,,3.9,Bq/kg-fresh
@@ -2937,6 +2985,10 @@ id,org,station,lat,lon,begperiod,Sample,Radionuclide,Dt,Dt_unc,ND,Unit
 268,TEPCO,T-S4,37.4286111111,141.0825,2026/6/17,Common skete (muscle),Cs-137,,,3.0,Bq/kg-fresh
 268,TEPCO,T-S4,37.4286111111,141.0825,2026/6/17,Red sea bream (muscle),Cs-137,,,4.0,Bq/kg-fresh
 268,TEPCO,T-S4,37.4286111111,141.0825,2026/6/17,Cinnamon flounder (muscle),Cs-137,,,3.4,Bq/kg-fresh
+268,TEPCO,T-S4,37.4286111111,141.0825,2026/6/17,Flatfish (muscle),H-3:TFWT,0.066,,,Bq/L
+268,TEPCO,T-S4,37.4286111111,141.0825,2026/6/17,Flatfish (muscle),H-3:TFWT,0.052,,,Bq/kg-fresh
+268,TEPCO,T-S4,37.4286111111,141.0825,2026/6/17,Flatfish (muscle),H-3:OBT,,,0.23,Bq/L
+268,TEPCO,T-S4,37.4286111111,141.0825,2026/6/17,Flatfish (muscle),H-3:OBT,,,0.033,Bq/kg-fresh
 268,TEPCO,T-S4,37.4286111111,141.0825,2026/5/20,Flatfish (muscle),Cs-134,,,4.1,Bq/kg-fresh
 268,TEPCO,T-S4,37.4286111111,141.0825,2026/5/20,Flatfish (muscle),Cs-134,,,5.9,Bq/kg-fresh
 268,TEPCO,T-S4,37.4286111111,141.0825,2026/5/20,Common skete (muscle),Cs-134,,,3.4,Bq/kg-fresh
@@ -4551,6 +4603,10 @@ id,org,station,lat,lon,begperiod,Sample,Radionuclide,Dt,Dt_unc,ND,Unit
 270,TEPCO,T-S7,37.3111111111,141.0472222222,2026/6/18,Searobin (muscle),Cs-137,,,3.0,Bq/kg-fresh
 270,TEPCO,T-S7,37.3111111111,141.0472222222,2026/6/18,Microstomus achne (muscle),Cs-137,,,4.0,Bq/kg-fresh
 270,TEPCO,T-S7,37.3111111111,141.0472222222,2026/6/18,Red sea bream (muscle),Cs-137,,,3.2,Bq/kg-fresh
+270,TEPCO,T-S7,37.3111111111,141.0472222222,2026/6/18,Flatfish (muscle),H-3:TFWT,,,0.079,Bq/L
+270,TEPCO,T-S7,37.3111111111,141.0472222222,2026/6/18,Flatfish (muscle),H-3:TFWT,,,0.06,Bq/kg-fresh
+270,TEPCO,T-S7,37.3111111111,141.0472222222,2026/6/18,Flatfish (muscle),H-3:OBT,,,0.3,Bq/L
+270,TEPCO,T-S7,37.3111111111,141.0472222222,2026/6/18,Flatfish (muscle),H-3:OBT,,,0.042,Bq/kg-fresh
 270,TEPCO,T-S7,37.3111111111,141.0472222222,2026/5/27,Common skete (muscle),Cs-134,,,3.5,Bq/kg-fresh
 270,TEPCO,T-S7,37.3111111111,141.0472222222,2026/5/27,Flatfish (muscle),Cs-134,,,3.0,Bq/kg-fresh
 270,TEPCO,T-S7,37.3111111111,141.0472222222,2026/5/27,Flatfish (muscle),Cs-134,,,3.7,Bq/kg-fresh
@@ -5230,6 +5286,12 @@ id,org,station,lat,lon,begperiod,Sample,Radionuclide,Dt,Dt_unc,ND,Unit
 270,TEPCO,T-S7,37.3111111111,141.0472222222,2021/3/9,Marbled sole (muscle),Cs-137,,,3.4,Bq/kg-fresh
 270,TEPCO,T-S7,37.3111111111,141.0472222222,2021/3/9,Flathead (muscle),Cs-137,,,3.6,Bq/kg-fresh
 270,TEPCO,T-S7,37.3111111111,141.0472222222,2021/3/9,Roundnose flounder (muscle),Cs-137,,,3.7,Bq/kg-fresh
+271,TEPCO,T-S8,37.3833333333,141.0788888889,2026/10/21,Searobin (muscle),Cs-134,,,3.9,Bq/kg-fresh
+271,TEPCO,T-S8,37.3833333333,141.0788888889,2026/10/21,Japanese angel shark  (muscle),Cs-134,,,3.1,Bq/kg-fresh
+271,TEPCO,T-S8,37.3833333333,141.0788888889,2026/10/21,Blue crab (whole),Cs-134,,,3.3,Bq/kg-fresh
+271,TEPCO,T-S8,37.3833333333,141.0788888889,2026/10/21,Searobin (muscle),Cs-137,,,3.2,Bq/kg-fresh
+271,TEPCO,T-S8,37.3833333333,141.0788888889,2026/10/21,Japanese angel shark  (muscle),Cs-137,,,3.5,Bq/kg-fresh
+271,TEPCO,T-S8,37.3833333333,141.0788888889,2026/10/21,Blue crab (whole),Cs-137,,,3.7,Bq/kg-fresh
 271,TEPCO,T-S8,37.3833333333,141.0788888889,2026/9/3,Common skete (muscle),Cs-134,,,3.4,Bq/kg-fresh
 271,TEPCO,T-S8,37.3833333333,141.0788888889,2026/9/3,Blue crab (whole),Cs-134,,,4.0,Bq/kg-fresh
 271,TEPCO,T-S8,37.3833333333,141.0788888889,2026/9/3,Red sea bream (muscle),Cs-134,,,3.3,Bq/kg-fresh
@@ -5266,6 +5328,10 @@ id,org,station,lat,lon,begperiod,Sample,Radionuclide,Dt,Dt_unc,ND,Unit
 271,TEPCO,T-S8,37.3833333333,141.0788888889,2026/6/17,Microstomus achne (muscle),Cs-137,,,4.2,Bq/kg-fresh
 271,TEPCO,T-S8,37.3833333333,141.0788888889,2026/6/17,Searobin (muscle),Cs-137,,,4.0,Bq/kg-fresh
 271,TEPCO,T-S8,37.3833333333,141.0788888889,2026/6/17,Crimson sea bream (muscle),Cs-137,,,3.7,Bq/kg-fresh
+271,TEPCO,T-S8,37.3833333333,141.0788888889,2026/6/17,Flatfish (muscle),H-3:TFWT,0.12,,,Bq/L
+271,TEPCO,T-S8,37.3833333333,141.0788888889,2026/6/17,Flatfish (muscle),H-3:TFWT,0.091,,,Bq/kg-fresh
+271,TEPCO,T-S8,37.3833333333,141.0788888889,2026/6/17,Flatfish (muscle),H-3:OBT,,,0.28,Bq/L
+271,TEPCO,T-S8,37.3833333333,141.0788888889,2026/6/17,Flatfish (muscle),H-3:OBT,,,0.039,Bq/kg-fresh
 271,TEPCO,T-S8,37.3833333333,141.0788888889,2026/5/20,Lepidotrigla microptena (muscle),Cs-134,,,3.4,Bq/kg-fresh
 271,TEPCO,T-S8,37.3833333333,141.0788888889,2026/5/20,Flatfish (muscle),Cs-134,,,3.5,Bq/kg-fresh
 271,TEPCO,T-S8,37.3833333333,141.0788888889,2026/5/20,Flatfish (muscle),Cs-134,,,4.4,Bq/kg-fresh
@@ -6229,6 +6295,10 @@ id,org,station,lat,lon,begperiod,Sample,Radionuclide,Dt,Dt_unc,ND,Unit
 272,TEPCO,T-B1,37.5333333333,141.2166666667,2026/6/9,Common Japanese conger (muscle),Cs-137,,,3.0,Bq/kg-fresh
 272,TEPCO,T-B1,37.5333333333,141.2166666667,2026/6/9,Red sea bream (muscle),Cs-137,,,3.6,Bq/kg-fresh
 272,TEPCO,T-B1,37.5333333333,141.2166666667,2026/6/9,John dory (muscle),Cs-137,,,3.2,Bq/kg-fresh
+272,TEPCO,T-B1,37.5333333333,141.2166666667,2026/6/9,Flatfish (muscle),H-3:TFWT,0.12,,,Bq/L
+272,TEPCO,T-B1,37.5333333333,141.2166666667,2026/6/9,Flatfish (muscle),H-3:TFWT,0.091,,,Bq/kg-fresh
+272,TEPCO,T-B1,37.5333333333,141.2166666667,2026/6/9,Flatfish (muscle),H-3:OBT,,,0.26,Bq/L
+272,TEPCO,T-B1,37.5333333333,141.2166666667,2026/6/9,Flatfish (muscle),H-3:OBT,,,0.036,Bq/kg-fresh
 272,TEPCO,T-B1,37.5333333333,141.2166666667,2026/5/12,Lepidotrigla microptena (muscle),Cs-134,,,2.7,Bq/kg-fresh
 272,TEPCO,T-B1,37.5333333333,141.2166666667,2026/5/12,Yellow goosefish (whole),Cs-134,,,2.6,Bq/kg-fresh
 272,TEPCO,T-B1,37.5333333333,141.2166666667,2026/5/12,Common skete (muscle),Cs-134,,,3.9,Bq/kg-fresh
@@ -7295,6 +7365,10 @@ id,org,station,lat,lon,begperiod,Sample,Radionuclide,Dt,Dt_unc,ND,Unit
 273,TEPCO,T-B2,37.5166666667,141.2333333333,2026/6/9,John dory (muscle),Cs-137,,,4.3,Bq/kg-fresh
 273,TEPCO,T-B2,37.5166666667,141.2333333333,2026/6/9,Common Japanese conger (muscle),Cs-137,,,2.9,Bq/kg-fresh
 273,TEPCO,T-B2,37.5166666667,141.2333333333,2026/6/9,Red sea bream (muscle),Cs-137,,,3.9,Bq/kg-fresh
+273,TEPCO,T-B2,37.5166666667,141.2333333333,2026/6/9,Flatfish (muscle),H-3:TFWT,0.1,,,Bq/L
+273,TEPCO,T-B2,37.5166666667,141.2333333333,2026/6/9,Flatfish (muscle),H-3:TFWT,0.076,,,Bq/kg-fresh
+273,TEPCO,T-B2,37.5166666667,141.2333333333,2026/6/9,Flatfish (muscle),H-3:OBT,,,0.26,Bq/L
+273,TEPCO,T-B2,37.5166666667,141.2333333333,2026/6/9,Flatfish (muscle),H-3:OBT,,,0.037,Bq/kg-fresh
 273,TEPCO,T-B2,37.5166666667,141.2333333333,2026/5/12,Yellow goosefish (whole),Cs-134,,,2.6,Bq/kg-fresh
 273,TEPCO,T-B2,37.5166666667,141.2333333333,2026/5/12,Sea bass (muscle),Cs-134,,,3.7,Bq/kg-fresh
 273,TEPCO,T-B2,37.5166666667,141.2333333333,2026/5/12,Lepidotrigla microptena (muscle),Cs-134,,,3.1,Bq/kg-fresh
@@ -8323,6 +8397,18 @@ id,org,station,lat,lon,begperiod,Sample,Radionuclide,Dt,Dt_unc,ND,Unit
 273,TEPCO,T-B2,37.5166666667,141.2333333333,2021/3/19,Roundnose flounder (muscle),Cs-137,,,3.7,Bq/kg-fresh
 273,TEPCO,T-B2,37.5166666667,141.2333333333,2021/3/19,Ridged-eye flounder (muscle),Cs-137,,,3.6,Bq/kg-fresh
 273,TEPCO,T-B2,37.5166666667,141.2333333333,2021/3/19,Willowy flounder (muscle),Cs-137,,,3.4,Bq/kg-fresh
+274,TEPCO,T-B3,37.4077777778,141.1541666667,2026/10/17,Takifugu snyderi (muscle),Cs-134,,,4.0,Bq/kg-fresh
+274,TEPCO,T-B3,37.4077777778,141.1541666667,2026/10/17,Searobin (muscle),Cs-134,,,3.5,Bq/kg-fresh
+274,TEPCO,T-B3,37.4077777778,141.1541666667,2026/10/17,Common skete (muscle),Cs-134,,,3.2,Bq/kg-fresh
+274,TEPCO,T-B3,37.4077777778,141.1541666667,2026/10/17,Crimson sea bream (muscle),Cs-134,,,3.8,Bq/kg-fresh
+274,TEPCO,T-B3,37.4077777778,141.1541666667,2026/10/17,Red sea bream (muscle),Cs-134,,,3.7,Bq/kg-fresh
+274,TEPCO,T-B3,37.4077777778,141.1541666667,2026/10/17,John dory (muscle),Cs-134,,,3.8,Bq/kg-fresh
+274,TEPCO,T-B3,37.4077777778,141.1541666667,2026/10/17,Takifugu snyderi (muscle),Cs-137,,,2.8,Bq/kg-fresh
+274,TEPCO,T-B3,37.4077777778,141.1541666667,2026/10/17,Searobin (muscle),Cs-137,,,3.1,Bq/kg-fresh
+274,TEPCO,T-B3,37.4077777778,141.1541666667,2026/10/17,Common skete (muscle),Cs-137,,,4.1,Bq/kg-fresh
+274,TEPCO,T-B3,37.4077777778,141.1541666667,2026/10/17,Crimson sea bream (muscle),Cs-137,,,3.8,Bq/kg-fresh
+274,TEPCO,T-B3,37.4077777778,141.1541666667,2026/10/17,Red sea bream (muscle),Cs-137,,,2.9,Bq/kg-fresh
+274,TEPCO,T-B3,37.4077777778,141.1541666667,2026/10/17,John dory (muscle),Cs-137,,,4.0,Bq/kg-fresh
 274,TEPCO,T-B3,37.4077777778,141.1541666667,2026/9/12,Takifugu snyderi (muscle),Cs-134,,,4.1,Bq/kg-fresh
 274,TEPCO,T-B3,37.4077777778,141.1541666667,2026/9/12,Searobin (muscle),Cs-134,,,4.3,Bq/kg-fresh
 274,TEPCO,T-B3,37.4077777778,141.1541666667,2026/9/12,Smooth dogfish (muscle),Cs-134,,,3.3,Bq/kg-fresh
@@ -8353,6 +8439,10 @@ id,org,station,lat,lon,begperiod,Sample,Radionuclide,Dt,Dt_unc,ND,Unit
 274,TEPCO,T-B3,37.4077777778,141.1541666667,2026/6/20,Sea bass (muscle),Cs-137,,,2.9,Bq/kg-fresh
 274,TEPCO,T-B3,37.4077777778,141.1541666667,2026/6/20,Crimson sea bream (muscle),Cs-137,,,3.7,Bq/kg-fresh
 274,TEPCO,T-B3,37.4077777778,141.1541666667,2026/6/20,Red sea bream (muscle),Cs-137,,,4.3,Bq/kg-fresh
+274,TEPCO,T-B3,37.4077777778,141.1541666667,2026/6/20,Flatfish (muscle),H-3:TFWT,,,0.074,Bq/L
+274,TEPCO,T-B3,37.4077777778,141.1541666667,2026/6/20,Flatfish (muscle),H-3:TFWT,,,0.056,Bq/kg-fresh
+274,TEPCO,T-B3,37.4077777778,141.1541666667,2026/6/20,Flatfish (muscle),H-3:OBT,,,0.27,Bq/L
+274,TEPCO,T-B3,37.4077777778,141.1541666667,2026/6/20,Flatfish (muscle),H-3:OBT,,,0.038,Bq/kg-fresh
 274,TEPCO,T-B3,37.4077777778,141.1541666667,2026/4/14,Lepidotrigla microptena (muscle),Cs-134,,,4.1,Bq/kg-fresh
 274,TEPCO,T-B3,37.4077777778,141.1541666667,2026/4/14,Yellow goosefish (whole),Cs-134,,,3.2,Bq/kg-fresh
 274,TEPCO,T-B3,37.4077777778,141.1541666667,2026/4/14,Pointhead flounder (muscle),Cs-134,,,4.1,Bq/kg-fresh
@@ -9315,6 +9405,16 @@ id,org,station,lat,lon,begperiod,Sample,Radionuclide,Dt,Dt_unc,ND,Unit
 274,TEPCO,T-B3,37.4077777778,141.1541666667,2021/3/18,Roundnose flounder (muscle),Cs-137,,,3.4,Bq/kg-fresh
 274,TEPCO,T-B3,37.4077777778,141.1541666667,2021/3/18,Ridged-eye flounder (muscle),Cs-137,,,4.0,Bq/kg-fresh
 274,TEPCO,T-B3,37.4077777778,141.1541666667,2021/3/18,Sea bass (muscle),Cs-137,,,4.0,Bq/kg-fresh
+275,TEPCO,T-B4,37.3483333333,141.1486111111,2026/10/17,Takifugu snyderi (muscle),Cs-134,,,3.3,Bq/kg-fresh
+275,TEPCO,T-B4,37.3483333333,141.1486111111,2026/10/17,Flatfish (muscle),Cs-134,,,3.4,Bq/kg-fresh
+275,TEPCO,T-B4,37.3483333333,141.1486111111,2026/10/17,Crimson sea bream (muscle),Cs-134,,,4.0,Bq/kg-fresh
+275,TEPCO,T-B4,37.3483333333,141.1486111111,2026/10/17,Red sea bream (muscle),Cs-134,,,3.2,Bq/kg-fresh
+275,TEPCO,T-B4,37.3483333333,141.1486111111,2026/10/17,Searobin (muscle),Cs-134,,,3.2,Bq/kg-fresh
+275,TEPCO,T-B4,37.3483333333,141.1486111111,2026/10/17,Takifugu snyderi (muscle),Cs-137,,,4.0,Bq/kg-fresh
+275,TEPCO,T-B4,37.3483333333,141.1486111111,2026/10/17,Flatfish (muscle),Cs-137,,,3.2,Bq/kg-fresh
+275,TEPCO,T-B4,37.3483333333,141.1486111111,2026/10/17,Crimson sea bream (muscle),Cs-137,,,3.7,Bq/kg-fresh
+275,TEPCO,T-B4,37.3483333333,141.1486111111,2026/10/17,Red sea bream (muscle),Cs-137,,,4.2,Bq/kg-fresh
+275,TEPCO,T-B4,37.3483333333,141.1486111111,2026/10/17,Searobin (muscle),Cs-137,,,3.7,Bq/kg-fresh
 275,TEPCO,T-B4,37.3483333333,141.1486111111,2026/9/12,Lepidotrigla microptena (muscle),Cs-134,,,3.2,Bq/kg-fresh
 275,TEPCO,T-B4,37.3483333333,141.1486111111,2026/9/12,Takifugu snyderi (muscle),Cs-134,,,4.3,Bq/kg-fresh
 275,TEPCO,T-B4,37.3483333333,141.1486111111,2026/9/12,Crimson sea bream (muscle),Cs-134,,,3.2,Bq/kg-fresh
@@ -9349,6 +9449,10 @@ id,org,station,lat,lon,begperiod,Sample,Radionuclide,Dt,Dt_unc,ND,Unit
 275,TEPCO,T-B4,37.3483333333,141.1486111111,2026/6/20,Red sea bream (muscle),Cs-137,,,3.7,Bq/kg-fresh
 275,TEPCO,T-B4,37.3483333333,141.1486111111,2026/6/20,Smooth dogfish (muscle),Cs-137,,,4.0,Bq/kg-fresh
 275,TEPCO,T-B4,37.3483333333,141.1486111111,2026/6/20,Searobin (muscle),Cs-137,,,3.2,Bq/kg-fresh
+275,TEPCO,T-B4,37.3483333333,141.1486111111,2026/6/20,Flatfish (muscle),H-3:TFWT,0.079,,,Bq/L
+275,TEPCO,T-B4,37.3483333333,141.1486111111,2026/6/20,Flatfish (muscle),H-3:TFWT,0.06,,,Bq/kg-fresh
+275,TEPCO,T-B4,37.3483333333,141.1486111111,2026/6/20,Flatfish (muscle),H-3:OBT,,,0.27,Bq/L
+275,TEPCO,T-B4,37.3483333333,141.1486111111,2026/6/20,Flatfish (muscle),H-3:OBT,,,0.037,Bq/kg-fresh
 275,TEPCO,T-B4,37.3483333333,141.1486111111,2026/4/14,Lepidotrigla microptena (muscle),Cs-134,,,3.6,Bq/kg-fresh
 275,TEPCO,T-B4,37.3483333333,141.1486111111,2026/4/14,Pointhead flounder (muscle),Cs-134,,,3.3,Bq/kg-fresh
 275,TEPCO,T-B4,37.3483333333,141.1486111111,2026/4/14,Flatfish (muscle),Cs-134,,,3.4,Bq/kg-fresh

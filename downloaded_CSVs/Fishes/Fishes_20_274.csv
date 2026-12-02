@@ -1,7 +1,19 @@
-﻿File Creation Date,2026-12-01
+﻿File Creation Date,2026-12-02
 Sampling Location,Around 10km offshore of 1F site (T-B3) (Fish)
 
 Date and time of Sampling,Sample,Radionuclide,Dt,ND,Unit
+2026/10/17,Takifugu snyderi (muscle),Cs-134,,4.0,Bq/kg-fresh
+2026/10/17,Searobin (muscle),Cs-134,,3.5,Bq/kg-fresh
+2026/10/17,Common skete (muscle),Cs-134,,3.2,Bq/kg-fresh
+2026/10/17,Crimson sea bream (muscle),Cs-134,,3.8,Bq/kg-fresh
+2026/10/17,Red sea bream (muscle),Cs-134,,3.7,Bq/kg-fresh
+2026/10/17,John dory (muscle),Cs-134,,3.8,Bq/kg-fresh
+2026/10/17,Takifugu snyderi (muscle),Cs-137,,2.8,Bq/kg-fresh
+2026/10/17,Searobin (muscle),Cs-137,,3.1,Bq/kg-fresh
+2026/10/17,Common skete (muscle),Cs-137,,4.1,Bq/kg-fresh
+2026/10/17,Crimson sea bream (muscle),Cs-137,,3.8,Bq/kg-fresh
+2026/10/17,Red sea bream (muscle),Cs-137,,2.9,Bq/kg-fresh
+2026/10/17,John dory (muscle),Cs-137,,4.0,Bq/kg-fresh
 2026/9/12,Takifugu snyderi (muscle),Cs-134,,4.1,Bq/kg-fresh
 2026/9/12,Searobin (muscle),Cs-134,,4.3,Bq/kg-fresh
 2026/9/12,Smooth dogfish (muscle),Cs-134,,3.3,Bq/kg-fresh
@@ -32,6 +44,10 @@ Date and time of Sampling,Sample,Radionuclide,Dt,ND,Unit
 2026/6/20,Sea bass (muscle),Cs-137,,2.9,Bq/kg-fresh
 2026/6/20,Crimson sea bream (muscle),Cs-137,,3.7,Bq/kg-fresh
 2026/6/20,Red sea bream (muscle),Cs-137,,4.3,Bq/kg-fresh
+2026/6/20,Flatfish (muscle),H-3:TFWT,,0.074,Bq/L
+2026/6/20,Flatfish (muscle),H-3:TFWT,,0.056,Bq/kg-fresh
+2026/6/20,Flatfish (muscle),H-3:OBT,,0.27,Bq/L
+2026/6/20,Flatfish (muscle),H-3:OBT,,0.038,Bq/kg-fresh
 2026/4/14,Lepidotrigla microptena (muscle),Cs-134,,4.1,Bq/kg-fresh
 2026/4/14,Yellow goosefish (whole),Cs-134,,3.2,Bq/kg-fresh
 2026/4/14,Pointhead flounder (muscle),Cs-134,,4.1,Bq/kg-fresh

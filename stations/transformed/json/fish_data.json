@@ -5670,6 +5670,126 @@
     "lon":141.0422222222,
     "data":[
       {
+        "begperiod":"2026\/10\/30",
+        "Sample":"Common skete (muscle)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":3.6,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/30",
+        "Sample":"Blue crab (whole)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":3.6,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/30",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":3.8,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/30",
+        "Sample":"Red sea bream (muscle)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":3.9,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/30",
+        "Sample":"John dory (muscle)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":3.6,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/30",
+        "Sample":"Crimson sea bream (muscle)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":3.6,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/30",
+        "Sample":"Common skete (muscle)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":4.0,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/30",
+        "Sample":"Blue crab (whole)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":3.5,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/30",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":4.3,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/30",
+        "Sample":"Red sea bream (muscle)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":3.4,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/30",
+        "Sample":"John dory (muscle)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":4.0,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/30",
+        "Sample":"Crimson sea bream (muscle)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":3.7,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
         "begperiod":"2026\/9\/30",
         "Sample":"Common skete (muscle)",
         "Radionuclide":"Cs-134",
@@ -6045,6 +6165,46 @@
         "Radionuclide":"Cs-137",
         "Dt":null,
         "ND":3.3,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/11",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:TFWT",
+        "Dt":0.076,
+        "ND":null,
+        "Unit":"Bq\/L",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/11",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:TFWT",
+        "Dt":0.06,
+        "ND":null,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/11",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:OBT",
+        "Dt":null,
+        "ND":0.23,
+        "Unit":"Bq\/L",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/11",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:OBT",
+        "Dt":null,
+        "ND":0.032,
         "Unit":"Bq\/kg-fresh",
         "Dt_unc":null,
         "ND_unc":null
@@ -13559,6 +13719,46 @@
     "lon":141.0625,
     "data":[
       {
+        "begperiod":"2026\/10\/30",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":7.4,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/30",
+        "Sample":"Searobin (muscle)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":3.5,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/30",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":7.3,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/30",
+        "Sample":"Searobin (muscle)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":3.8,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
         "begperiod":"2026\/9\/30",
         "Sample":"Chub mackerel (muscle)",
         "Radionuclide":"Cs-134",
@@ -13934,6 +14134,46 @@
         "Radionuclide":"Cs-137",
         "Dt":null,
         "ND":3.6,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/11",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:TFWT",
+        "Dt":0.09,
+        "ND":null,
+        "Unit":"Bq\/L",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/11",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:TFWT",
+        "Dt":0.07,
+        "ND":null,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/11",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:OBT",
+        "Dt":null,
+        "ND":0.23,
+        "Unit":"Bq\/L",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/11",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:OBT",
+        "Dt":null,
+        "ND":0.032,
         "Unit":"Bq\/kg-fresh",
         "Dt_unc":null,
         "ND_unc":null
@@ -20288,6 +20528,46 @@
     "lon":141.0788888889,
     "data":[
       {
+        "begperiod":"2026\/10\/21",
+        "Sample":"Blue crab (whole)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":2.9,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/21",
+        "Sample":"Searobin (muscle)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":4.1,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/21",
+        "Sample":"Blue crab (whole)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":4.1,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/21",
+        "Sample":"Searobin (muscle)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":4.0,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
         "begperiod":"2026\/9\/2",
         "Sample":"Common skete (muscle)",
         "Radionuclide":"Cs-134",
@@ -20923,6 +21203,46 @@
         "Radionuclide":"Cs-137",
         "Dt":8.9,
         "ND":null,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/17",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:TFWT",
+        "Dt":0.078,
+        "ND":null,
+        "Unit":"Bq\/L",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/17",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:TFWT",
+        "Dt":0.062,
+        "ND":null,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/17",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:OBT",
+        "Dt":null,
+        "ND":0.23,
+        "Unit":"Bq\/L",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/17",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:OBT",
+        "Dt":null,
+        "ND":0.031,
         "Unit":"Bq\/kg-fresh",
         "Dt_unc":null,
         "ND_unc":null
@@ -29037,6 +29357,166 @@
     "lon":141.0825,
     "data":[
       {
+        "begperiod":"2026\/10\/21",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":4.3,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/21",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":5.9,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/21",
+        "Sample":"Searobin (muscle)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":3.7,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/21",
+        "Sample":"Common skete (muscle)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":4.0,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/21",
+        "Sample":"Crimson sea bream (muscle)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":3.4,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/21",
+        "Sample":"Japanese amberjack (muscle)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":4.0,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/21",
+        "Sample":"Blue crab (whole)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":3.4,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/21",
+        "Sample":"John dory (muscle)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":3.3,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/21",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":3.8,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/21",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":5.3,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/21",
+        "Sample":"Searobin (muscle)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":3.8,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/21",
+        "Sample":"Common skete (muscle)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":4.0,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/21",
+        "Sample":"Crimson sea bream (muscle)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":3.2,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/21",
+        "Sample":"Japanese amberjack (muscle)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":4.5,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/21",
+        "Sample":"Blue crab (whole)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":3.7,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/21",
+        "Sample":"John dory (muscle)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":3.2,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
         "begperiod":"2026\/9\/2",
         "Sample":"Flatfish (muscle)",
         "Radionuclide":"Cs-134",
@@ -29472,6 +29952,46 @@
         "Radionuclide":"Cs-137",
         "Dt":null,
         "ND":3.4,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/17",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:TFWT",
+        "Dt":0.066,
+        "ND":null,
+        "Unit":"Bq\/L",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/17",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:TFWT",
+        "Dt":0.052,
+        "ND":null,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/17",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:OBT",
+        "Dt":null,
+        "ND":0.23,
+        "Unit":"Bq\/L",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/17",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:OBT",
+        "Dt":null,
+        "ND":0.033,
         "Unit":"Bq\/kg-fresh",
         "Dt_unc":null,
         "ND_unc":null
@@ -45635,6 +46155,46 @@
         "ND_unc":null
       },
       {
+        "begperiod":"2026\/6\/18",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:TFWT",
+        "Dt":null,
+        "ND":0.079,
+        "Unit":"Bq\/L",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/18",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:TFWT",
+        "Dt":null,
+        "ND":0.06,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/18",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:OBT",
+        "Dt":null,
+        "ND":0.3,
+        "Unit":"Bq\/L",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/18",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:OBT",
+        "Dt":null,
+        "ND":0.042,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
         "begperiod":"2026\/5\/27",
         "Sample":"Common skete (muscle)",
         "Radionuclide":"Cs-134",
@@ -52434,6 +52994,66 @@
     "lon":141.0788888889,
     "data":[
       {
+        "begperiod":"2026\/10\/21",
+        "Sample":"Searobin (muscle)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":3.9,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/21",
+        "Sample":"Japanese angel shark  (muscle)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":3.1,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/21",
+        "Sample":"Blue crab (whole)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":3.3,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/21",
+        "Sample":"Searobin (muscle)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":3.2,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/21",
+        "Sample":"Japanese angel shark  (muscle)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":3.5,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/21",
+        "Sample":"Blue crab (whole)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":3.7,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
         "begperiod":"2026\/9\/3",
         "Sample":"Common skete (muscle)",
         "Radionuclide":"Cs-134",
@@ -52789,6 +53409,46 @@
         "Radionuclide":"Cs-137",
         "Dt":null,
         "ND":3.7,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/17",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:TFWT",
+        "Dt":0.12,
+        "ND":null,
+        "Unit":"Bq\/L",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/17",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:TFWT",
+        "Dt":0.091,
+        "ND":null,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/17",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:OBT",
+        "Dt":null,
+        "ND":0.28,
+        "Unit":"Bq\/L",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/17",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:OBT",
+        "Dt":null,
+        "ND":0.039,
         "Unit":"Bq\/kg-fresh",
         "Dt_unc":null,
         "ND_unc":null
@@ -62428,6 +63088,46 @@
         "Radionuclide":"Cs-137",
         "Dt":null,
         "ND":3.2,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/9",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:TFWT",
+        "Dt":0.12,
+        "ND":null,
+        "Unit":"Bq\/L",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/9",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:TFWT",
+        "Dt":0.091,
+        "ND":null,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/9",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:OBT",
+        "Dt":null,
+        "ND":0.26,
+        "Unit":"Bq\/L",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/9",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:OBT",
+        "Dt":null,
+        "ND":0.036,
         "Unit":"Bq\/kg-fresh",
         "Dt_unc":null,
         "ND_unc":null
@@ -73102,6 +73802,46 @@
         "ND_unc":null
       },
       {
+        "begperiod":"2026\/6\/9",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:TFWT",
+        "Dt":0.1,
+        "ND":null,
+        "Unit":"Bq\/L",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/9",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:TFWT",
+        "Dt":0.076,
+        "ND":null,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/9",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:OBT",
+        "Dt":null,
+        "ND":0.26,
+        "Unit":"Bq\/L",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/9",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:OBT",
+        "Dt":null,
+        "ND":0.037,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
         "begperiod":"2026\/5\/12",
         "Sample":"Yellow goosefish (whole)",
         "Radionuclide":"Cs-134",
@@ -83391,6 +84131,126 @@
     "lon":141.1541666667,
     "data":[
       {
+        "begperiod":"2026\/10\/17",
+        "Sample":"Takifugu snyderi (muscle)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":4.0,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/17",
+        "Sample":"Searobin (muscle)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":3.5,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/17",
+        "Sample":"Common skete (muscle)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":3.2,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/17",
+        "Sample":"Crimson sea bream (muscle)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":3.8,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/17",
+        "Sample":"Red sea bream (muscle)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":3.7,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/17",
+        "Sample":"John dory (muscle)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":3.8,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/17",
+        "Sample":"Takifugu snyderi (muscle)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":2.8,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/17",
+        "Sample":"Searobin (muscle)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":3.1,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/17",
+        "Sample":"Common skete (muscle)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":4.1,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/17",
+        "Sample":"Crimson sea bream (muscle)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":3.8,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/17",
+        "Sample":"Red sea bream (muscle)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":2.9,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/17",
+        "Sample":"John dory (muscle)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":4.0,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
         "begperiod":"2026\/9\/12",
         "Sample":"Takifugu snyderi (muscle)",
         "Radionuclide":"Cs-134",
@@ -83686,6 +84546,46 @@
         "Radionuclide":"Cs-137",
         "Dt":null,
         "ND":4.3,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/20",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:TFWT",
+        "Dt":null,
+        "ND":0.074,
+        "Unit":"Bq\/L",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/20",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:TFWT",
+        "Dt":null,
+        "ND":0.056,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/20",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:OBT",
+        "Dt":null,
+        "ND":0.27,
+        "Unit":"Bq\/L",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/20",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:OBT",
+        "Dt":null,
+        "ND":0.038,
         "Unit":"Bq\/kg-fresh",
         "Dt_unc":null,
         "ND_unc":null
@@ -93320,6 +94220,106 @@
     "lon":141.1486111111,
     "data":[
       {
+        "begperiod":"2026\/10\/17",
+        "Sample":"Takifugu snyderi (muscle)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":3.3,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/17",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":3.4,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/17",
+        "Sample":"Crimson sea bream (muscle)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":4.0,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/17",
+        "Sample":"Red sea bream (muscle)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":3.2,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/17",
+        "Sample":"Searobin (muscle)",
+        "Radionuclide":"Cs-134",
+        "Dt":null,
+        "ND":3.2,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/17",
+        "Sample":"Takifugu snyderi (muscle)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":4.0,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/17",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":3.2,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/17",
+        "Sample":"Crimson sea bream (muscle)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":3.7,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/17",
+        "Sample":"Red sea bream (muscle)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":4.2,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/10\/17",
+        "Sample":"Searobin (muscle)",
+        "Radionuclide":"Cs-137",
+        "Dt":null,
+        "ND":3.7,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
         "begperiod":"2026\/9\/12",
         "Sample":"Lepidotrigla microptena (muscle)",
         "Radionuclide":"Cs-134",
@@ -93655,6 +94655,46 @@
         "Radionuclide":"Cs-137",
         "Dt":null,
         "ND":3.2,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/20",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:TFWT",
+        "Dt":0.079,
+        "ND":null,
+        "Unit":"Bq\/L",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/20",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:TFWT",
+        "Dt":0.06,
+        "ND":null,
+        "Unit":"Bq\/kg-fresh",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/20",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:OBT",
+        "Dt":null,
+        "ND":0.27,
+        "Unit":"Bq\/L",
+        "Dt_unc":null,
+        "ND_unc":null
+      },
+      {
+        "begperiod":"2026\/6\/20",
+        "Sample":"Flatfish (muscle)",
+        "Radionuclide":"H-3:OBT",
+        "Dt":null,
+        "ND":0.037,
         "Unit":"Bq\/kg-fresh",
         "Dt_unc":null,
         "ND_unc":null
