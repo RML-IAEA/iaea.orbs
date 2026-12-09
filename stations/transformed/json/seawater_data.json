@@ -10,6 +10,15 @@
         "depth":"Surface",
         "data":[
           {
+            "begperiod":"2026\/12\/7 7:42",
+            "Cs-134":null,
+            "Cs-134_nd":0.35,
+            "Cs-137":null,
+            "Cs-137_nd":0.31,
+            "H-3":null,
+            "H-3_nd":null
+          },
+          {
             "begperiod":"2026\/12\/6 7:57",
             "Cs-134":null,
             "Cs-134_nd":0.3,
@@ -192,9 +201,9 @@
           {
             "begperiod":"2026\/11\/16 7:23",
             "Cs-134":null,
-            "Cs-134_nd":0.33,
-            "Cs-137":null,
-            "Cs-137_nd":0.32,
+            "Cs-134_nd":0.0012,
+            "Cs-137":0.11,
+            "Cs-137_nd":null,
             "H-3":1.6,
             "H-3_nd":null
           },
@@ -18285,6 +18294,15 @@
         "depth":"Surface",
         "data":[
           {
+            "begperiod":"2026\/12\/7 6:40",
+            "Cs-134":null,
+            "Cs-134_nd":0.77,
+            "Cs-137":null,
+            "Cs-137_nd":0.5,
+            "H-3":null,
+            "H-3_nd":null
+          },
+          {
             "begperiod":"2026\/12\/6 6:39",
             "Cs-134":null,
             "Cs-134_nd":0.98,
@@ -18467,9 +18485,9 @@
           {
             "begperiod":"2026\/11\/16 7:27",
             "Cs-134":null,
-            "Cs-134_nd":0.78,
-            "Cs-137":null,
-            "Cs-137_nd":0.79,
+            "Cs-134_nd":0.0012,
+            "Cs-137":0.021,
+            "Cs-137_nd":null,
             "H-3":null,
             "H-3_nd":null
           },
@@ -36875,6 +36893,15 @@
         "depth":"Surface",
         "data":[
           {
+            "begperiod":"2026\/12\/7 7:10",
+            "Cs-134":null,
+            "Cs-134_nd":0.69,
+            "Cs-137":null,
+            "Cs-137_nd":0.59,
+            "H-3":null,
+            "H-3_nd":null
+          },
+          {
             "begperiod":"2026\/12\/6 9:10",
             "Cs-134":null,
             "Cs-134_nd":0.91,
@@ -37057,9 +37084,9 @@
           {
             "begperiod":"2026\/11\/16 7:40",
             "Cs-134":null,
-            "Cs-134_nd":0.78,
-            "Cs-137":null,
-            "Cs-137_nd":0.75,
+            "Cs-134_nd":0.0012,
+            "Cs-137":0.035,
+            "Cs-137_nd":null,
             "H-3":null,
             "H-3_nd":null
           },
