@@ -15345,6 +15345,28 @@ id,org,station,lat,lon,begperiod,Sample,Radionuclide,Dt,Dt_unc,ND,Unit
 276,Fukushima Pref.,,37.8740305556,141.1,2021/04/01,Black rockfish,Cs-137,,,7.7,Bq/kg-fresh
 276,Fukushima Pref.,,37.8740305556,141.1,2021/04/01,Black rockfish,Cs-137,,,6.2,Bq/kg-fresh
 276,Fukushima Pref.,,37.8740305556,141.1,2021/04/01,Black rockfish,Cs-137,,,7.4,Bq/kg-fresh
+277,Fukushima Pref.,,36.9788833333,141.1,2026/11/11,Yellow goosefish,Cs-134,,,7.3,Bq/kg
+277,Fukushima Pref.,,36.9788833333,141.1,2026/11/11,Redwing searobin,Cs-134,,,9.6,Bq/kg
+277,Fukushima Pref.,,36.9788833333,141.1,2026/11/11,Roundnose flounder,Cs-134,,,9.5,Bq/kg
+277,Fukushima Pref.,,36.9788833333,141.1,2026/11/11,Pacific barrelfish,Cs-134,,,9.2,Bq/kg
+277,Fukushima Pref.,,36.9788833333,141.1,2026/11/11,Blackthroat seaperch,Cs-134,,,8.3,Bq/kg
+277,Fukushima Pref.,,36.9788833333,141.1,2026/11/11,Mirror dory,Cs-134,,,12.0,Bq/kg
+277,Fukushima Pref.,,36.9788833333,141.1,2026/11/11,Rikuzen flounder,Cs-134,,,11.0,Bq/kg
+277,Fukushima Pref.,,36.9788833333,141.1,2026/11/11,Microstomus achne,Cs-134,,,9.6,Bq/kg
+277,Fukushima Pref.,,36.9788833333,141.1,2026/11/11,Jack mackerel,Cs-134,,,9.5,Bq/kg
+277,Fukushima Pref.,,36.9788833333,141.1,2026/11/11,Blue mackerel,Cs-134,,,8.8,Bq/kg
+277,Fukushima Pref.,,36.9788833333,141.1,2026/11/11,Tiger puffer,Cs-134,,,7.9,Bq/kg
+277,Fukushima Pref.,,36.9788833333,141.1,2026/11/11,Yellow goosefish,Cs-137,,,7.1,Bq/kg
+277,Fukushima Pref.,,36.9788833333,141.1,2026/11/11,Redwing searobin,Cs-137,,,8.5,Bq/kg
+277,Fukushima Pref.,,36.9788833333,141.1,2026/11/11,Roundnose flounder,Cs-137,,,7.5,Bq/kg
+277,Fukushima Pref.,,36.9788833333,141.1,2026/11/11,Pacific barrelfish,Cs-137,,,7.6,Bq/kg
+277,Fukushima Pref.,,36.9788833333,141.1,2026/11/11,Blackthroat seaperch,Cs-137,,,7.4,Bq/kg
+277,Fukushima Pref.,,36.9788833333,141.1,2026/11/11,Mirror dory,Cs-137,,,6.7,Bq/kg
+277,Fukushima Pref.,,36.9788833333,141.1,2026/11/11,Rikuzen flounder,Cs-137,,,8.1,Bq/kg
+277,Fukushima Pref.,,36.9788833333,141.1,2026/11/11,Microstomus achne,Cs-137,,,8.3,Bq/kg
+277,Fukushima Pref.,,36.9788833333,141.1,2026/11/11,Jack mackerel,Cs-137,,,9.2,Bq/kg
+277,Fukushima Pref.,,36.9788833333,141.1,2026/11/11,Blue mackerel,Cs-137,,,8.4,Bq/kg
+277,Fukushima Pref.,,36.9788833333,141.1,2026/11/11,Tiger puffer,Cs-137,,,9.0,Bq/kg
 277,Fukushima Pref.,,36.9788833333,141.1,2026/11/04,Smooth dogfish,Cs-134,,,7.9,Bq/kg
 277,Fukushima Pref.,,36.9788833333,141.1,2026/11/04,Yellow goosefish,Cs-134,,,9.5,Bq/kg
 277,Fukushima Pref.,,36.9788833333,141.1,2026/11/04,Ridged-eye flounder,Cs-134,,,7.9,Bq/kg
@@ -28911,6 +28933,22 @@ id,org,station,lat,lon,begperiod,Sample,Radionuclide,Dt,Dt_unc,ND,Unit
 277,Fukushima Pref.,,36.9788833333,141.1,2021/04/03,Yellow body rockfish,Cs-137,,,7.6,Bq/kg-fresh
 277,Fukushima Pref.,,36.9788833333,141.1,2021/04/03,Scorpionfish,Cs-137,,,6.8,Bq/kg-fresh
 277,Fukushima Pref.,,36.9788833333,141.1,2021/04/03,Sullen rockfish,Cs-137,,,7.1,Bq/kg-fresh
+278,Fukushima Pref.,,37.6264916667,141.1,2026/11/06,Roundnose flounder,Cs-134,,,7.8,Bq/kg
+278,Fukushima Pref.,,37.6264916667,141.1,2026/11/06,Microstomus achne,Cs-134,,,9.4,Bq/kg
+278,Fukushima Pref.,,37.6264916667,141.1,2026/11/06,Conger eel,Cs-134,,,8.8,Bq/kg
+278,Fukushima Pref.,,37.6264916667,141.1,2026/11/06,Chub mackerel,Cs-134,,,8.2,Bq/kg
+278,Fukushima Pref.,,37.6264916667,141.1,2026/11/06,Rikuzen flounder,Cs-134,,,11.0,Bq/kg
+278,Fukushima Pref.,,37.6264916667,141.1,2026/11/06,Brown hakeling,Cs-134,,,11.0,Bq/kg
+278,Fukushima Pref.,,37.6264916667,141.1,2026/11/06,Littlemouth flounder,Cs-134,,,8.1,Bq/kg
+278,Fukushima Pref.,,37.6264916667,141.1,2026/11/06,Jack mackerel,Cs-134,,,6.4,Bq/kg
+278,Fukushima Pref.,,37.6264916667,141.1,2026/11/06,Roundnose flounder,Cs-137,,,6.4,Bq/kg
+278,Fukushima Pref.,,37.6264916667,141.1,2026/11/06,Microstomus achne,Cs-137,,,8.5,Bq/kg
+278,Fukushima Pref.,,37.6264916667,141.1,2026/11/06,Conger eel,Cs-137,,,7.9,Bq/kg
+278,Fukushima Pref.,,37.6264916667,141.1,2026/11/06,Chub mackerel,Cs-137,,,7.3,Bq/kg
+278,Fukushima Pref.,,37.6264916667,141.1,2026/11/06,Rikuzen flounder,Cs-137,,,8.3,Bq/kg
+278,Fukushima Pref.,,37.6264916667,141.1,2026/11/06,Brown hakeling,Cs-137,,,7.9,Bq/kg
+278,Fukushima Pref.,,37.6264916667,141.1,2026/11/06,Littlemouth flounder,Cs-137,,,8.3,Bq/kg
+278,Fukushima Pref.,,37.6264916667,141.1,2026/11/06,Jack mackerel,Cs-137,,,7.0,Bq/kg
 278,Fukushima Pref.,,37.6264916667,141.1,2026/10/30,Redwing searobin,Cs-134,,,8.1,Bq/kg
 278,Fukushima Pref.,,37.6264916667,141.1,2026/10/30,Roundnose flounder,Cs-134,,,8.4,Bq/kg
 278,Fukushima Pref.,,37.6264916667,141.1,2026/10/30,Yellow goosefish,Cs-134,,,9.9,Bq/kg
@@ -32909,6 +32947,44 @@ id,org,station,lat,lon,begperiod,Sample,Radionuclide,Dt,Dt_unc,ND,Unit
 278,Fukushima Pref.,,37.6264916667,141.1,2021/04/01,Black rockfish,Cs-134,,,8.9,Bq/kg-fresh
 278,Fukushima Pref.,,37.6264916667,141.1,2021/04/01,Black rockfish,Cs-137,,,8.2,Bq/kg-fresh
 278,Fukushima Pref.,,37.6264916667,141.1,2021/04/01,Black rockfish,Cs-137,270.0,,,Bq/kg-fresh
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Crimson sea bream,Cs-134,,,8.0,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Olive flounder,Cs-134,,,9.6,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Red sea bream,Cs-134,,,7.6,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Takifugu snyderi,Cs-134,,,6.3,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,White croaker,Cs-134,,,8.0,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Marbled sole,Cs-134,,,8.1,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Conger eel,Cs-134,,,8.0,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Hairtail,Cs-134,,,7.7,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Fox jacopever,Cs-134,,,8.5,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Spotted Flathead,Cs-134,,,8.6,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Ridged-eye flounder,Cs-134,,,7.7,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Whip stingray,Cs-134,,,8.6,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Horsehead tilefish,Cs-134,,,9.1,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Black sea bream,Cs-134,,,9.3,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Lizardfish,Cs-134,,,8.0,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Spottedtail morwong,Cs-134,,,8.1,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Yellowbarred red rockfish,Cs-134,,,9.1,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Sea conger,Cs-134,,,9.5,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Longfinned bullseye,Cs-134,,,8.6,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Crimson sea bream,Cs-137,,,8.3,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Olive flounder,Cs-137,,,9.7,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Red sea bream,Cs-137,,,8.1,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Takifugu snyderi,Cs-137,,,8.0,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,White croaker,Cs-137,,,5.9,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Marbled sole,Cs-137,,,7.4,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Conger eel,Cs-137,,,7.0,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Hairtail,Cs-137,,,7.6,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Fox jacopever,Cs-137,,,9.0,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Spotted Flathead,Cs-137,,,7.5,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Ridged-eye flounder,Cs-137,,,9.1,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Whip stingray,Cs-137,,,5.9,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Horsehead tilefish,Cs-137,,,9.7,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Black sea bream,Cs-137,,,8.3,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Lizardfish,Cs-137,,,8.3,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Spottedtail morwong,Cs-137,,,7.6,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Yellowbarred red rockfish,Cs-137,,,8.0,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Sea conger,Cs-137,,,7.7,Bq/kg
+279,Fukushima Pref.,,37.215675,141.1,2026/11/11,Longfinned bullseye,Cs-137,,,8.0,Bq/kg
 279,Fukushima Pref.,,37.215675,141.1,2026/10/20,Redwing searobin,Cs-134,,,8.9,Bq/kg
 279,Fukushima Pref.,,37.215675,141.1,2026/10/20,Yellow goosefish,Cs-134,,,8.0,Bq/kg
 279,Fukushima Pref.,,37.215675,141.1,2026/10/20,Takifugu snyderi,Cs-134,,,12.0,Bq/kg
@@ -34781,6 +34857,14 @@ id,org,station,lat,lon,begperiod,Sample,Radionuclide,Dt,Dt_unc,ND,Unit
 279,Fukushima Pref.,,37.215675,141.1,2021/04/04,Black rockfish,Cs-137,,,7.8,Bq/kg-fresh
 279,Fukushima Pref.,,37.215675,141.1,2021/04/04,Black rockfish,Cs-137,,,7.2,Bq/kg-fresh
 279,Fukushima Pref.,,37.215675,141.1,2021/04/04,Black rockfish,Cs-137,,,6.5,Bq/kg-fresh
+280,Fukushima Pref.,,37.7838194444,141.1,2026/11/06,Greeneye,Cs-134,,,9.0,Bq/kg
+280,Fukushima Pref.,,37.7838194444,141.1,2026/11/06,Yellow goosefish,Cs-134,,,9.3,Bq/kg
+280,Fukushima Pref.,,37.7838194444,141.1,2026/11/06,Pacific barrelfish,Cs-134,,,8.7,Bq/kg
+280,Fukushima Pref.,,37.7838194444,141.1,2026/11/06,Willowy flounder,Cs-134,,,8.2,Bq/kg
+280,Fukushima Pref.,,37.7838194444,141.1,2026/11/06,Greeneye,Cs-137,,,7.3,Bq/kg
+280,Fukushima Pref.,,37.7838194444,141.1,2026/11/06,Yellow goosefish,Cs-137,,,8.0,Bq/kg
+280,Fukushima Pref.,,37.7838194444,141.1,2026/11/06,Pacific barrelfish,Cs-137,,,6.0,Bq/kg
+280,Fukushima Pref.,,37.7838194444,141.1,2026/11/06,Willowy flounder,Cs-137,,,7.2,Bq/kg
 280,Fukushima Pref.,,37.7838194444,141.1,2026/11/04,Common skate,Cs-134,,,8.5,Bq/kg
 280,Fukushima Pref.,,37.7838194444,141.1,2026/11/04,Olive flounder,Cs-134,,,7.0,Bq/kg
 280,Fukushima Pref.,,37.7838194444,141.1,2026/11/04,Redwing searobin,Cs-134,,,7.7,Bq/kg
@@ -41391,6 +41475,18 @@ id,org,station,lat,lon,begperiod,Sample,Radionuclide,Dt,Dt_unc,ND,Unit
 282,Fukushima Pref.,,37.4909888889,141.1,2021/05/18,Scorpionfish,Cs-137,,,7.7,Bq/kg-fresh
 282,Fukushima Pref.,,37.4909888889,141.1,2021/05/18,Rikuzen flounder,Cs-137,,,8.1,Bq/kg-fresh
 282,Fukushima Pref.,,37.4909888889,141.1,2021/05/18,Microstomus achne,Cs-137,,,8.4,Bq/kg-fresh
+283,Fukushima Pref.,,37.2787194444,141.1,2026/11/11,Striped jewfish,Cs-134,,,9.3,Bq/kg
+283,Fukushima Pref.,,37.2787194444,141.1,2026/11/11,Japanese parrot fish,Cs-134,,,9.1,Bq/kg
+283,Fukushima Pref.,,37.2787194444,141.1,2026/11/11,John dory,Cs-134,,,8.3,Bq/kg
+283,Fukushima Pref.,,37.2787194444,141.1,2026/11/11,Bluefin searobin,Cs-134,,,5.6,Bq/kg
+283,Fukushima Pref.,,37.2787194444,141.1,2026/11/11,Smooth dogfish,Cs-134,,,9.4,Bq/kg
+283,Fukushima Pref.,,37.2787194444,141.1,2026/11/11,Half-smooth golden pufferfish,Cs-134,,,8.4,Bq/kg
+283,Fukushima Pref.,,37.2787194444,141.1,2026/11/11,Striped jewfish,Cs-137,,,7.9,Bq/kg
+283,Fukushima Pref.,,37.2787194444,141.1,2026/11/11,Japanese parrot fish,Cs-137,,,6.9,Bq/kg
+283,Fukushima Pref.,,37.2787194444,141.1,2026/11/11,John dory,Cs-137,,,7.3,Bq/kg
+283,Fukushima Pref.,,37.2787194444,141.1,2026/11/11,Bluefin searobin,Cs-137,,,9.0,Bq/kg
+283,Fukushima Pref.,,37.2787194444,141.1,2026/11/11,Smooth dogfish,Cs-137,,,8.5,Bq/kg
+283,Fukushima Pref.,,37.2787194444,141.1,2026/11/11,Half-smooth golden pufferfish,Cs-137,,,7.3,Bq/kg
 283,Fukushima Pref.,,37.2787194444,141.1,2026/09/02,Greenling,Cs-134,,,9.8,Bq/kg
 283,Fukushima Pref.,,37.2787194444,141.1,2026/09/02,Japanese amberjack,Cs-134,,,8.7,Bq/kg
 283,Fukushima Pref.,,37.2787194444,141.1,2026/09/02,Greenling,Cs-137,,,6.9,Bq/kg
@@ -43718,6 +43814,18 @@ id,org,station,lat,lon,begperiod,Sample,Radionuclide,Dt,Dt_unc,ND,Unit
 335,FA,,37.634825,141.0958333333,2023/11/29,Jack mackerel (muscle),H-3,,,0.27,Bq/kg
 335,FA,,37.634825,141.0958333333,2023/11/29,White croaker (muscle),H-3,,,0.27,Bq/kg
 335,FA,,37.634825,141.0958333333,2023/11/29,White croaker (muscle),H-3,,,0.27,Bq/kg
+368,NRA,,37.1741555556,141.1838694444,2025/04/16,Olive flounder(meat),Cs-134,,,,Bq/kg-fresh
+368,NRA,,37.1741555556,141.1838694444,2025/04/16,Round-nose flounder(meat),Cs-134,,,,Bq/kg-fresh
+368,NRA,,37.1741555556,141.1838694444,2025/04/16,Olive flounder(meat),Cs-137,0.27,0.0096,,Bq/kg-fresh
+368,NRA,,37.1741555556,141.1838694444,2025/04/16,Round-nose flounder(meat),Cs-137,0.22,0.0097,,Bq/kg-fresh
+368,NRA,,37.1741555556,141.1838694444,2025/04/16,Olive flounder,H-3:TFWT,0.056,0.011,,Bq/L-water
+368,NRA,,37.1741555556,141.1838694444,2025/04/16,Roundnose flounder,H-3:TFWT,0.073,0.011,,Bq/L-water
+368,NRA,,37.1741555556,141.1838694444,2025/04/16,Olive flounder,H-3:TFWT,0.042,0.0082,,Bq/kg-fresh
+368,NRA,,37.1741555556,141.1838694444,2025/04/16,Roundnose flounder,H-3:TFWT,0.055,0.084,,Bq/kg-fresh
+368,NRA,,37.1741555556,141.1838694444,2025/04/16,Olive flounder,H-3:OBT,,,,Bq/L-combustion water
+368,NRA,,37.1741555556,141.1838694444,2025/04/16,Roundnose flounder,H-3:OBT,,,,Bq/L-combustion water
+368,NRA,,37.1741555556,141.1838694444,2025/04/16,Olive flounder,H-3:OBT,,,,Bq/kg-fresh
+368,NRA,,37.1741555556,141.1838694444,2025/04/16,Roundnose flounder,H-3:OBT,,,,Bq/kg-fresh
 368,NRA,,37.1741555556,141.1838694444,2024/10/16,Marbled sole(meat),Cs-134,,,,Bq/kg-fresh
 368,NRA,,37.1741555556,141.1838694444,2024/10/16,Marbled sole(meat),Cs-137,0.48,0.014,,Bq/kg-fresh
 368,NRA,,37.1741555556,141.1838694444,2024/05/09,Marbled sole(meat),Cs-134,,,,Bq/kg-fresh
@@ -43738,6 +43846,26 @@ id,org,station,lat,lon,begperiod,Sample,Radionuclide,Dt,Dt_unc,ND,Unit
 368,NRA,,37.1741555556,141.1838694444,2023/12/06,Marbled sole(meat),Cs-134,,,,Bq/kg-fresh
 368,NRA,,37.1741555556,141.1838694444,2023/12/06,Bluefin searobin(meat),Cs-137,0.39,0.013,,Bq/kg-fresh
 368,NRA,,37.1741555556,141.1838694444,2023/12/06,Marbled sole(meat),Cs-137,0.5,0.014,,Bq/kg-fresh
+369,NRA,,37.6264916667,141.1,2025/11/03,Redwing searobin(meat),Cs-134,,,,Bq/kg-fresh
+369,NRA,,37.6264916667,141.1,2025/11/03,Red sea bream(meat),Cs-134,,,,Bq/kg-fresh
+369,NRA,,37.6264916667,141.1,2025/11/03,Marbled sole(meat),Cs-134,,,,Bq/kg-fresh
+369,NRA,,37.6264916667,141.1,2025/11/03,Redwing searobin(meat),Cs-137,0.24,0.011,,Bq/kg-fresh
+369,NRA,,37.6264916667,141.1,2025/11/03,Red sea bream(meat),Cs-137,0.23,0.011,,Bq/kg-fresh
+369,NRA,,37.6264916667,141.1,2025/11/03,Marbled sole(meat),Cs-137,0.17,0.011,,Bq/kg-fresh
+369,NRA,,37.6264916667,141.1,2025/06/03,Monk fish(meat),Cs-134,,,,Bq/kg-fresh
+369,NRA,,37.6264916667,141.1,2025/06/03,Crimson sea bream(meat),Cs-134,,,,Bq/kg-fresh
+369,NRA,,37.6264916667,141.1,2025/06/03,Olive flounder(meat),Cs-134,,,,Bq/kg-fresh
+369,NRA,,37.6264916667,141.1,2025/06/03,Monk fish(meat),Cs-137,0.1,0.008,,Bq/kg-fresh
+369,NRA,,37.6264916667,141.1,2025/06/03,Crimson sea bream(meat),Cs-137,0.19,0.01,,Bq/kg-fresh
+369,NRA,,37.6264916667,141.1,2025/06/03,Olive flounder(meat),Cs-137,0.44,0.012,,Bq/kg-fresh
+369,NRA,,37.6264916667,141.1,2025/06/03,Olive flounder,H-3:TFWT,0.064,0.011,,Bq/L-water
+369,NRA,,37.6264916667,141.1,2025/06/03,Crimson sea bream,H-3:TFWT,0.062,0.011,,Bq/L-water
+369,NRA,,37.6264916667,141.1,2025/06/03,Olive flounder,H-3:TFWT,0.048,0.0083,,Bq/kg-fresh
+369,NRA,,37.6264916667,141.1,2025/06/03,Crimson sea bream,H-3:TFWT,0.048,0.0084,,Bq/kg-fresh
+369,NRA,,37.6264916667,141.1,2025/06/03,Olive flounder,H-3:OBT,,,,Bq/L-combustion water
+369,NRA,,37.6264916667,141.1,2025/06/03,Crimson sea bream,H-3:OBT,,,,Bq/L-combustion water
+369,NRA,,37.6264916667,141.1,2025/06/03,Olive flounder,H-3:OBT,,,,Bq/kg-fresh
+369,NRA,,37.6264916667,141.1,2025/06/03,Crimson sea bream,H-3:OBT,,,,Bq/kg-fresh
 369,NRA,,37.6264916667,141.1,2024/11/10,Silver croaker(meat),Cs-134,,,,Bq/kg-fresh
 369,NRA,,37.6264916667,141.1,2024/11/10,Crimson sea bream(meat),Cs-134,,,,Bq/kg-fresh
 369,NRA,,37.6264916667,141.1,2024/11/10,Ridged-eye flounder (meat),Cs-134,,,,Bq/kg-fresh

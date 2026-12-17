@@ -1,7 +1,19 @@
-﻿File Creation Date,2026-12-16
+﻿File Creation Date,2026-12-17
 Sampling Location,
 
 Date and time of Sampling,Sample,Radionuclide,Dt,ND,Unit
+2025/04/16,Olive flounder(meat),Cs-134,,,Bq/kg-fresh
+2025/04/16,Round-nose flounder(meat),Cs-134,,,Bq/kg-fresh
+2025/04/16,Olive flounder(meat),Cs-137,0.27±0.0096,,Bq/kg-fresh
+2025/04/16,Round-nose flounder(meat),Cs-137,0.22±0.0097,,Bq/kg-fresh
+2025/04/16,Olive flounder,H-3:TFWT,0.056±0.011,,Bq/L-water
+2025/04/16,Roundnose flounder,H-3:TFWT,0.073±0.011,,Bq/L-water
+2025/04/16,Olive flounder,H-3:TFWT,0.042±0.0082,,Bq/kg-fresh
+2025/04/16,Roundnose flounder,H-3:TFWT,0.055±0.084,,Bq/kg-fresh
+2025/04/16,Olive flounder,H-3:OBT,,,Bq/L-combustion water
+2025/04/16,Roundnose flounder,H-3:OBT,,,Bq/L-combustion water
+2025/04/16,Olive flounder,H-3:OBT,,,Bq/kg-fresh
+2025/04/16,Roundnose flounder,H-3:OBT,,,Bq/kg-fresh
 2024/10/16,Marbled sole(meat),Cs-134,,,Bq/kg-fresh
 2024/10/16,Marbled sole(meat),Cs-137,0.48±0.014,,Bq/kg-fresh
 2024/05/09,Marbled sole(meat),Cs-134,,,Bq/kg-fresh
